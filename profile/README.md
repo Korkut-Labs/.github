@@ -1,14 +1,14 @@
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/Korkut-Labs/.github/main/profile/Korkut%20Labs%20Geometrik%20Logo.png" alt="Korkut Labs" width="100%">
-**Independent development. Creative innovation.**
 
-*It started with a missing feature.*
+<p><strong>Independent development. Creative innovation.</strong></p>
+
+<p><em>It started with a missing feature.</em></p>
 
 </div>
 
 ---
-
 ## About Us
 
 Korkut Labs is an independent development lab
