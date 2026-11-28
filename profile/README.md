@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Korkut-Labs/.github/main/profile/korkut-labs-logo.png.png" alt="Korkut Labs" width="100%">
+<img src="https://raw.githubusercontent.com/Korkut-Labs/.github/main/profile/korkut-labs-logo.png" alt="Korkut Labs" width="100%">
 
 <p><strong>Independent development. Creative innovation.</strong></p>
 
