@@ -1,7 +1,6 @@
 <div align="center">
 
-# KORKUT LABS
-
+<img src="https://raw.githubusercontent.com/Korkut-Labs/.github/main/profile/Korkut%20Labs%20Geometrik%20Logo.png" alt="Korkut Labs" width="100%">
 **Independent development. Creative innovation.**
 
 *It started with a missing feature.*
